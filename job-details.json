@@ -5491,12 +5491,13 @@
   },
   "ibps-rrb-xv-officer-scale-i-ii-iii-and-office-assistant-recruitment": {
     "organization": "Institute of Banking Personnel Selection (IBPS)",
-    "advertisement_number": "CRP RRBs-XV",
+    "advertisement_number": "Not mentioned in the official notification",
     "post_names": [
       "Officer Scale I",
       "Officer Scale II",
       "Officer Scale III",
-      "Office Assistant"
+      "Office Assistant",
+      "Probationary Officers / Management Trainees (CRP-PO/MTs-XVI)"
     ],
     "total_vacancies": "Not mentioned in the official notification",
     "vacancy_breakdown": "Not mentioned in the official notification",
@@ -5510,16 +5511,17 @@
     "application_end": "Not mentioned in the official notification",
     "exam_date": "Not mentioned in the official notification",
     "selection_process": [
-      "Online Preliminary Exam",
-      "Online Pre-Examination Training (PET) for candidates who opted for it"
+      "Online Pre-Examination Training (for eligible candidates)",
+      "Online Main Examination",
+      "Online Personality Test in Remote Proctored Mode (RPA Mode) / Interview"
     ],
     "exam_pattern": "Not mentioned in the official notification",
     "syllabus": "Not mentioned in the official notification",
     "documents_required": "Not mentioned in the official notification",
     "salary_pay_scale": "Not mentioned in the official notification",
     "important_instructions": [
-      "Online Pre-Examination Training for candidates who opted for PET under CRP-RRBs-XV posted on 11 Nov, 2026",
-      "Online Preliminary Exam Call Letter for CRP-RRBs-XV- Officer Scale I posted on 09 Nov, 2026"
+      "Online Pre-Examination Training available for candidates who opted for PET under CRP-RRBs-XV.",
+      "Notice for Online Personality Test in Remote Proctored Mode (RPA Mode) issued for CRP-PO/MT-XVI."
     ],
     "how_to_apply": "Not mentioned in the official notification",
     "reservation_policy": "Not mentioned in the official notification",
@@ -5529,21 +5531,22 @@
     "probation_training": "Not mentioned in the official notification",
     "career_progression": "Not mentioned in the official notification",
     "other_official_details": [
-      "The Institute of Banking Personnel Selection (IBPS) is an autonomous body created to assist organisations in selection of personnel at various levels."
+      "The Institute of Banking Personnel Selection (IBPS) is an autonomous body created to assist organisations in selection of personnel at various levels.",
+      "Candidate Grievance Lodging and Redressal Mechanism is available via CGRS."
     ],
     "official_notification_url": "https://www.ibps.in/",
-    "apply_url": "https://www.ibps.in/index.php/rural-bank-xv/",
-    "portal_category": "results-admit-cards",
-    "priority_score": 75,
-    "priority_reason": "The notification provides official updates regarding admit cards and pre-examination training for an active Institute of Banking Personnel Selection (IBPS) recruitment process (CRP RRBs-XV).",
+    "apply_url": "https://www.ibps.in/",
+    "portal_category": "latest-notifications",
+    "priority_score": 85,
+    "priority_reason": "The official source page contains active recruitment updates, result statuses, and notices for major banking exams such as CRP-RRBs-XV and CRP-PO/MTs-XVI from IBPS, a premier national banking recruitment body.",
     "title": "IBPS RRB XV-Officer Scale I/II/III and Office Assistant recruitment",
     "type": "Exam",
     "state": "Central Goverment",
-    "status": "Extended",
+    "status": "Closed",
     "category": "Exam",
     "source_url": "https://www.ibps.in/",
     "_extractor_version": "2026-09-12-universal-all-data-v2",
-    "_sheet_fingerprint": "3239ed048826c100e2eb858c8f20a2445416412a2807a386ff706509706c94f2"
+    "_sheet_fingerprint": "abb725ac3a87acda07191102eba42412c40a57330db03fe463475d9476f8325d"
   },
   "manager-engineering-in-hyderabad-metropolitan-water-supply-and-sewerage-board": {
     "organization": "TELANGANA PUBLIC SERVICE COMMISSION: HYDERABAD / Hyderabad Metropolitan Water Supply and Sewerage Board",
