@@ -5549,8 +5549,8 @@
     "_sheet_fingerprint": "abb725ac3a87acda07191102eba42412c40a57330db03fe463475d9476f8325d"
   },
   "manager-engineering-in-hyderabad-metropolitan-water-supply-and-sewerage-board": {
-    "organization": "TELANGANA PUBLIC SERVICE COMMISSION: HYDERABAD / Hyderabad Metropolitan Water Supply and Sewerage Board",
-    "advertisement_number": "04/OG/HM/2026, Dt. 18/09/2026",
+    "organization": "Telangana Public Service Commission (TGPSC) / Hyderabad Metropolitan Water Supply and Sewerage Board",
+    "advertisement_number": "04/OG/HM/2026",
     "post_names": [
       "Manager (Engineering) in Hyderabad Metropolitan Water Supply and Sewerage Board"
     ],
@@ -5645,75 +5645,97 @@
         "community_category": "TOTAL",
         "un_reserved": "06",
         "local": "124"
+      },
+      {
+        "community_category": "GRAND TOTAL",
+        "un_reserved": "130",
+        "local": "130"
       }
     ],
-    "job_location": "Telangana State (Multi Zone-II)",
-    "educational_qualification": "A Graduate in Engineering:\n1) 80% of posts for Civil Engineering.\n2) 15% of posts for Electrical / Mechanical Engineering.\n3) 5% of posts for CSE/IT/ECE Engineering.",
-    "other_eligibility": "He/She is a citizen of India and possesses the academic and other qualifications prescribed for the post, with character and antecedents suitable for service.",
-    "age_limit": "Min: 18 years, Max: 44 years as on 01/07/2026. An applicant should not be born after 01/07/2008 and not before 02/07/1982.",
+    "job_location": "Telangana (Multi Zone-II)",
+    "educational_qualification": "A Graduate in Engineering: 1) 80% of posts for Civil Engineering. 2) 15% of posts for Electrical / Mechanical Engineering. 3) 5% of posts for CSE/IT/ECE Engineering. The result of requisite educational qualification must have been declared by the concerned University as on the date of Notification i.e., 18/09/2026.",
+    "other_eligibility": [
+      "He/She is a citizen of India.",
+      "He/She possesses the academic and other qualifications prescribed for the post.",
+      "His/Her character and antecedents are such as to qualify him / her for such service.",
+      "The Applicants belonging to other States are not entitled for any kind of reservation."
+    ],
+    "age_limit": "Min 18 years and Max 44 years as on 01/07/2026. An applicant should not be born after 01/07/2008 and not be born before 02/07/1982. Upper age limit is raised up to 10 years i.e., from 34 years to 44 years as per G.O.Ms.No.86, G.A.(Ser.A) Department, Dt. 18/05/2026.",
     "age_relaxation": [
       "SC/ST/BCs & EWS: 5 Years",
       "Physically Handicapped persons: 10 Years",
       "Telangana State Government Employees (Employees of Corporations, Municipalities etc., are not eligible): Up to 5 Years based on the length of regular service.",
-      "Ex-Servicemen: 3 years & length of service rendered in the armed forces.",
-      "N.C.C. (who have worked as Instructor in N.C.C.): 3 Years & length of service rendered in the N.C.C."
+      "Ex-Servicemen: 3 years & length of service rendered in the armed forces (applicable for those released other than by way of dismissal or discharge on account of misconduct or inefficiency).",
+      "N.C.C. (who have worked as Instructor in N.C.C.): 3 Years & length of service rendered in the N.C.C. (applicable for a person recruited as a whole-time Cadet Corps Instructor on or after 1st January, 1963 having served for a period of not less than six months)."
     ],
     "application_fee": [
-      "Application Processing Fee: Rs. 1000/- for OC & BC applicants and Rs. 500/- for SC, ST and PwD applicants.",
-      "Examination Fee: Rs. 120/-. All unemployed applicants are exempted from payment of examination fee, whereas all Employees of any Government (Central / State / PSUs / Corporations / Other Government Sector) shall pay the prescribed examination fee."
+      "Online Application Processing Fee: Rs. 1000/- (Rupees One Thousand Only) for OC & BC applicants and Rs. 500/- (Rupees Five Hundred only) for SC, ST and PwD applicants.",
+      "Examination Fee: Rs. 120/- (Rupees One Hundred and Twenty Only) for applicants subject to exemptions. All unemployed applicants are exempted from payment of examination fee. All Employees of any Government (Central / State / PSUs / Corporations / Other Government Sector) shall pay the prescribed examination fee."
     ],
     "application_start": "23/09/2026",
     "application_end": "17/10/2026",
     "exam_date": "December - 2026 (Tentative)",
     "selection_process": [
-      "Selection of candidates will be made by Examination (Objective Type) by CBRT / OMR based on marks secured in the examination.",
-      "Qualifying marks: OC, Sportspersons & EWS – not less than 40%, BCs - not less than 35%, SCs, STs & PHs– not less than 30%.",
-      "Medical Examination for physical and mental fitness."
+      "The selection of candidates for appointment to the posts will be made by Examination (Objective Type) by CBRT / OMR based and the selection for the posts will be based on marks secured in the examination.",
+      "Qualifying marks: OC, Sportspersons & EWS – not less than 40%, BCs - not less than 35% and SCs, STs & PHs– not less than 30%.",
+      "Appearance in all the paper/papers at the Examination is compulsory.",
+      "Medical Examination for physical fitness."
     ],
     "exam_pattern": [
-      "Paper-I: General Studies and General Abilities - 150 Questions, 150 Marks, Duration: 150 Minutes (Bilingual: English and Telugu)",
-      "Paper-II: Concerned Subject - 150 Questions, 300 Marks, Duration: 150 Minutes (English)"
+      "Paper-I: General Studies and General Abilities - 150 Questions, 150 Minutes, 150 Maximum Marks (Bilingual i.e., English and Telugu).",
+      "Paper-II: Concerned Subject - 150 Questions, 150 Minutes, 300 Maximum Marks (English)."
     ],
     "syllabus": [
-      "Paper-I: General Studies and General Abilities: Current affairs (Regional, National and International); International Relations and Events; General Science & India's Achievements in Science and Technology; Environmental issues & Disaster Management; Economic and Social Development of India and Telangana; Geography of India and Telangana; History of Modern India & Indian National Movement; Telangana Statehood Movement and History; Indian Constitution, Political System, Governance and Public Policy; Social Exclusion & Rights issues; Society, Culture, Heritage, Arts and Literature of Telangana; Policies of Telangana State; Logical Reasoning, Analytical Ability and Data Interpretation; Basic English (10th class Standard).",
-      "Paper-II: Concerned Subject (Civil Engineering / Mechanical Engineering / Electrical Engineering / Electronics & Communication Engineering / Computer Science Engineering & Information Technology - Degree Level)"
+      "PAPER-I: GENERAL STUDIES AND GENERAL ABILITIES: 1. Current affairs – Regional, National and International. 2. International Relations and Events. 3. General Science; India’s Achievements in Science and Technology. 4. Environmental issues; Disaster Management- Prevention and Mitigation Strategies. 5. Economic and Social Development of India and Telangana. 6. Physical, Social and Economic Geography of India. 7. Physical, Social and Economic Geography and Demography of Telangana. 8. Socio-economic, Political and Cultural History of Modern India with special emphasis on Indian National Movement. 9. Socio-economic, Political and Cultural History of Telangana with special emphasis on Telangana Statehood Movement and formation of Telangana state. 10. Indian Constitution; Indian Political System; Governance and Public Policy. 11. Social Exclusion; Rights issues such as Gender, Caste, Tribe, Disability etc. and inclusive policies. 12. Society, Culture, Heritage, Arts and Literature of Telangana. 13. Policies of Telangana State. 14. Logical Reasoning; Analytical Ability and Data Interpretation. 15. Basic English (10th class Standard).",
+      "PAPER – II: CIVIL ENGINEERING (DEGREE LEVEL): Building Materials and Construction; Strength of Materials and Theory of Structures; Cement Concrete and Steel Structures; Fluid Mechanics and Hydraulics; Hydrology and Water Resources Engineering; Environmental Engineering; Transportation Engineering; Soil Mechanics and Foundation Engineering; Estimation, Costing and Construction Management; Construction Management; Surveying.",
+      "PAPER-II: MECHANICAL ENGINEERING (DEGREE LEVEL): Section I: Applied Mechanics and Design (Engineering Mechanics, Strength of Materials, Theory of Machines, Vibrations, Machine Design); Section II: Fluid Mechanics and Thermal Sciences (Fluid Mechanics, Heat-Transfer, Thermodynamics, Power Engineering, I.C. Engines, Refrigeration and Air-Conditioning, Turbomachinery); Section III: Materials, Manufacturing and Industrial Engineering (Engineering Materials, Metal Casting, Metal Forming, Joining Processes, Machining and Machine Tool Operations, Metrology and Inspection, Computer Integrated Manufacturing, Production Planning and Control, Inventory Control, Operations Research).",
+      "PAPER- II: ELECTRICAL ENGINEERING (DEGREE LEVEL): Electric Circuits and Fields; Electrical Machines; Power Systems; Control Systems; Electrical and Electronic Measurements; Analog and Digital Electronics; Power Electronics; Electric Drives; Utilization.",
+      "PAPER- II: ELECTRONICS & COMMUNICATION ENGINEERING (DEGREE LEVEL): Section-I: Engineering Mathematics (Linear Algebra, Calculus, Differential Equations, Complex Variables, Probability and Statistics, Numerical Methods); Section-II: Networks, Electronic Devices, Analog Circuits, Amplifiers; Section-III: Digital circuits, Combinatorial circuits, Sequential circuits, Microprocessor (8085), Signals and Systems, Linear Time-Invariant (LTI) Systems, Control Systems, Tools and techniques for LTI control system analysis; Section-IV: Communications, Analog communication systems, Digital communication systems, Digital modulation schemes, Electromagnetics.",
+      "PAPER- II: COMPUTER SCIENCE ENGINEERING & INFORMATION TECHNOLOGY (DEGREE LEVEL): 1. Probability and Statistics. 2. Set Theory & Algebra. 3. Combinatorics and Discrete Structures, Graph Theory, Mathematical Logic. 4. Digital Logic. 5. Computer Organization and Architecture. 6. Programming and Data Structures. 7. Algorithms. 8. Theory of Computation. 9. Compiler Design. 10. Operating Systems. 11. Databases. 12. Information Systems and Software Engineering. 13. Computer Networks. 14. Web Technologies. 15. OOPS Concepts, Programming in C++ and JAVA. 16. Data Mining."
     ],
     "documents_required": [
       "PDF Application form",
       "Hall Ticket",
-      "Aadhaar Card / Voter ID / Passport / Driving License / Service ID Card / Passbook / PAN Card",
+      "Aadhaar Card / Voter ID / Pass Port / Driving License / Service ID Cards / Passbook / PAN Card",
       "Proof of Educational Qualifications",
       "S.S.C / CBSE / ICSE (For Date of Birth)",
       "School Study Certificate (1st to 7th Class)",
-      "Certificate of Residence (where applicable)",
-      "Declaration by the Unemployed (For fee exemption)",
+      "Certificate of Residence (where the applicant has not studied in Educational Institution) (1st to 7th Class period) obtained from competent authority of Telangana Government",
+      "Declaration by the Unemployed (For claiming exemption from payment of exam fee)",
       "No Objection Certificate from Employer",
-      "Service Certificate (If claiming age relaxation as employee)",
+      "Service Certificate (If any employee claimed Age relaxation)",
       "Certificate claiming sports reservation",
-      "Certificate claiming Ex-servicemen age relaxation",
-      "Community Certificate for BCs, SCs & STs issued by Tahasildar/RDO",
+      "Certificate claiming Ex-servicemen for age relaxation",
+      "Community Certificate for BCs, SCs & STs obtained from Revenue Authority not below the rank of Tahasildar/RDO working under Telangana Government",
       "Community, Nativity and Date of Birth Certificate",
-      "Non-Creamy Layer Certificate for BCs (Form- VIIB)",
-      "Latest Income Certificate for EWS reservation",
-      "Disability Certificate in SADAREM format for PwD applicants"
+      "Non-Creamy Layer Certificate for BCs obtained from Revenue Authority not below the rank of Tahasildar/RDO working under Telangana Government",
+      "Latest Income Certificate in prescribed format for EWS reservation",
+      "Disability certificate in SADAREM format (for differently abled applicants)"
     ],
     "salary_pay_scale": "Rs. 54,220 - 1,33,630/-",
     "important_instructions": [
-      "One Time Registration (OTR) is not considered as an application for any post.",
-      "Applicants need to submit ONLINE applications specifically and mandatorily.",
-      "Applicants must retain the mobile number and email-ID registered in OTR.",
-      "Electronic gadgets/devices are banned inside the examination hall.",
+      "Applicants are advised to submit online applications well before the closing date.",
+      "One Time Registration (OTR) is not considered as an application for any post under any circumstances.",
+      "Applicants need to submit ONLINE applications for this notification specifically and mandatorily.",
+      "The appearance in all the paper/papers at the Examination is compulsory. Absence in any of the paper/papers will automatically render candidature for disqualification.",
+      "Electronic gadgets like mobile phones, smart watches, calculators are strictly banned inside the examination centre.",
       "Writing symbols or identification marks on OMR/Answer script is strictly prohibited."
     ],
     "how_to_apply": [
-      "Step-I: Visit https://www.tgpsc.gov.in and register via OTR to obtain TGPSC ID (or login with existing TGPSC ID).",
-      "Step-II: Click on ONLINE Application Link, login with OTP, verify OTR details, select examination centre, preview and click SAVE & PAYMENT.",
-      "Step-III: Pay prescribed fee online via Net Banking, Debit Card, Credit Card or UPI.",
-      "Step-IV: Download the generated PDF application containing the Reference ID Number for future correspondence."
+      "Step-I: Register via OTR on the Commission's website https://www.tgpsc.gov.in to obtain TGPSC ID if not already registered.",
+      "Step-II: Login using TGPSC ID and Date of Birth, verify details fetched from OTR, select examination centre, preview the application, and click on SAVE & PAYMENT.",
+      "Step-III: Pay the prescribed fee through online payment modes (Net Banking, Debit Card, Credit Card, and UPI).",
+      "Step-IV: Download a copy of the submitted application form in PDF and retain the Reference ID Number for future correspondence."
     ],
-    "reservation_policy": "Reservations in direct recruitment for ST, SC, BC, EWS, Persons with Disabilities, Women, and Meritorious Sportsperson as per Rule 22 & 22(A) of Telangana State and Subordinate Service Rules 1996 and local reservations (95%) for Multi Zone-II under G.O.Ms.No.124.",
+    "reservation_policy": [
+      "Reservations are applicable in direct recruitment in respect of Scheduled Tribes, Scheduled Castes, Backward Classes, Economically Weaker Sections, Persons with Disabilities, and Horizontal Reservation for Women and meritorious sportsperson as per Rule 22 & 22(A) of Telangana State and Subordinate Service Rules 1996.",
+      "Local Reservation (95%) is applicable to all posts notified under Multi Zone-II as per Para-8 of G.O.Ms.No.124.",
+      "Applicants belonging to SC, ST, BC, EWS & Differently abled who avail upper age relaxation will also be considered for Open Category (OC) vacancies."
+    ],
     "physical_standards": "Not mentioned in the official notification",
-    "medical_standards": "Appointment is subject to being found medically fit, of sound health, active habits, free from any bodily defect or infirmity.",
+    "medical_standards": [
+      "The appointment of selected candidates will be subject to their being found medically fit in the appropriate Medical Examination, provided he/she is of sound health, active habits free from any bodily defect or infirmity, satisfactory character and conduct."
+    ],
     "exam_centers": [
       "HYDERABAD (including HMDA Jurisdiction)",
       "NALGONDA",
@@ -5723,22 +5745,23 @@
     "probation_training": "Not mentioned in the official notification",
     "career_progression": "Not mentioned in the official notification",
     "other_official_details": [
-      "Recruitment is processed as per notification, Board Service Regulations, and relevant G.Os.",
-      "Normalisation of scores via percentile basis will be applied if exams are conducted in multi-sessions."
+      "The notification number is 04/OG/HM/2026, dated 18/09/2026.",
+      "The recruitment process includes normalization of scores for Computer Based Tests if conducted in multi-sessions.",
+      "Objection on provisional key can be filed online with a fee of Rs. 500/- per question."
     ],
     "official_notification_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL05PVElGTi5fMDQtT0ctSE0tMjAyNi1NQU5BR0VSSE1XU1NCMjAyNjA5MTgxNzQ4MDEucGRmYWNjZXNzdGltZT0yMDI2LTEyLTE4r95v17a0y2d8i13v",
     "apply_url": "https://application.tgpsc.gov.in/CandidateEntryOG042026",
     "portal_category": "latest-notifications",
     "priority_score": 95,
-    "priority_reason": "Live state-level public service commission recruitment notification with a substantial number of engineering vacancies, clear deadlines, and active application window.",
+    "priority_reason": "Live direct recruitment notification issued by TGPSC for 130 Manager (Engineering) vacancies with an open application window from 23/09/2026 to 17/10/2026.",
     "title": "Manager (Engineering) in\r\nHyderabad Metropolitan Water\r\nSupply and Sewerage Board",
     "type": "Job",
     "state": "Telangana",
-    "status": "Open",
+    "status": "Closed",
     "category": "Job",
     "source_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL05PVElGTi5fMDQtT0ctSE0tMjAyNi1NQU5BR0VSSE1XU1NCMjAyNjA5MTgxNzQ4MDEucGRmYWNjZXNzdGltZT0yMDI2LTEyLTE4r95v17a0y2d8i13v",
     "_extractor_version": "2026-09-12-universal-all-data-v2",
-    "_sheet_fingerprint": "e2e10d53dc533dc4287da745882229d608be7e265231f8dc91903e1ae1d1c2dc"
+    "_sheet_fingerprint": "4c09d751542ee759f49c8b365207d4a265479e376715d545715418b4ccce01b4"
   },
   "telangana-forest-beat-officer-fbo-2026-expected-to-release-its-notification-soon": {
     "organization": "Telangana Public Service Commission (TGPSC)",
