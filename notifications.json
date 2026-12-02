@@ -1723,5 +1723,30 @@
     "lastUpdated": "2026-11-17T19:39:15+00:00",
     "contentSignature": "{\"applicationEnd\":\"\",\"applicationStart\":\"\",\"applyLink\":\"\",\"category\":\"Exam\",\"date\":\"\",\"editCorrection\":\"\",\"examDate\":\"13th December 2026 (Sunday) FN & AN\",\"officialLink\":\"https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQk5PVEUtQUVFRS1FWEFNUy1TQ0hFRFVMRTIwMjYxMTE3MTY0OTIxLnBkZmFjY2Vzc3RpbWU9MjAyNi0xMi0zMQ==r95v17a0y2d8i13v\",\"state\":\"Telangana\",\"status\":\"Notification Published\",\"title\":\"ASSISTANT EXECUTIVE ENGINEERS (ELECTRICAL) IN\\nTRANSPORT, ROADS & BUILDINGS DEPARTMENT. Computer Based Test (CBT) announced.\",\"type\":\"Exam\"}",
     "isNew": false
+  },
+  {
+    "_identity": [
+      "row",
+      "job",
+      "central goverment",
+      "centralised employment notification (cen) no. 09/2026 recruitment for various posts of isolated categories",
+      "https://www.rrbapply.gov.in/assets/forms/cen_09_2026_isolatedcategory.pdf"
+    ],
+    "type": "Job",
+    "state": "Central Goverment",
+    "category": "Job",
+    "title": "CENTRALISED EMPLOYMENT NOTIFICATION (CEN) No. 09/2026\r\nRecruitment for various posts of Isolated Categories",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "examDate": "",
+    "editCorrection": "",
+    "date": "",
+    "officialLink": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
+    "applyLink": "https://www.rrbapply.gov.in/#/auth/home",
+    "status": "closing soon",
+    "firstSeen": "2026-12-02T09:26:31+00:00",
+    "lastUpdated": "2026-12-02T09:26:31+00:00",
+    "contentSignature": "{\"applicationEnd\":\"\",\"applicationStart\":\"\",\"applyLink\":\"https://www.rrbapply.gov.in/#/auth/home\",\"category\":\"Job\",\"date\":\"\",\"editCorrection\":\"\",\"examDate\":\"\",\"officialLink\":\"https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf\",\"state\":\"Central Goverment\",\"status\":\"closing soon\",\"title\":\"CENTRALISED EMPLOYMENT NOTIFICATION (CEN) No. 09/2026\\r\\nRecruitment for various posts of Isolated Categories\",\"type\":\"Job\"}",
+    "isNew": true
   }
 ]
