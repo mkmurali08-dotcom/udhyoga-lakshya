@@ -1747,6 +1747,31 @@
     "firstSeen": "2026-12-02T09:26:31+00:00",
     "lastUpdated": "2026-12-02T09:26:31+00:00",
     "contentSignature": "{\"applicationEnd\":\"\",\"applicationStart\":\"\",\"applyLink\":\"https://www.rrbapply.gov.in/#/auth/home\",\"category\":\"Job\",\"date\":\"\",\"editCorrection\":\"\",\"examDate\":\"\",\"officialLink\":\"https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf\",\"state\":\"Central Goverment\",\"status\":\"closing soon\",\"title\":\"CENTRALISED EMPLOYMENT NOTIFICATION (CEN) No. 09/2026\\r\\nRecruitment for various posts of Isolated Categories\",\"type\":\"Job\"}",
+    "isNew": false
+  },
+  {
+    "_identity": [
+      "row",
+      "results",
+      "telangana",
+      "s i pwt – 2026 dated 29th nov 2026: preliminary key",
+      "https://www.tgprb.in/si_pc_2026/si%20pwt%20preliminary%20key.pdf"
+    ],
+    "type": "Results",
+    "state": "Telangana",
+    "category": "Results",
+    "title": "S I PWT – 2026 DATED 29TH NOV 2026: PRELIMINARY KEY",
+    "applicationStart": "",
+    "applicationEnd": "",
+    "examDate": "",
+    "editCorrection": "",
+    "date": "",
+    "officialLink": "https://www.tgprb.in/SI_PC_2026/SI%20PWT%20Preliminary%20Key.pdf",
+    "applyLink": "",
+    "status": "Answer key",
+    "firstSeen": "2026-12-09T13:54:18+00:00",
+    "lastUpdated": "2026-12-09T13:54:18+00:00",
+    "contentSignature": "{\"applicationEnd\":\"\",\"applicationStart\":\"\",\"applyLink\":\"\",\"category\":\"Results\",\"date\":\"\",\"editCorrection\":\"\",\"examDate\":\"\",\"officialLink\":\"https://www.tgprb.in/SI_PC_2026/SI%20PWT%20Preliminary%20Key.pdf\",\"state\":\"Telangana\",\"status\":\"Answer key\",\"title\":\"S I PWT – 2026 DATED 29TH NOV 2026: PRELIMINARY KEY\",\"type\":\"Results\"}",
     "isNew": true
   }
 ]
