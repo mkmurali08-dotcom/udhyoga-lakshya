@@ -3707,10 +3707,9 @@
   },
   "ibps-rrb-office-assistants-preliminary-examination": {
     "organization": "Institute of Banking Personnel Selection (IBPS)",
-    "advertisement_number": "CRP-RRBs-XV",
+    "advertisement_number": "Not mentioned in the official notification",
     "post_names": [
-      "Office Assistants",
-      "Officer Scale I"
+      "Office Assistants"
     ],
     "total_vacancies": "Not mentioned in the official notification",
     "vacancy_breakdown": "Not mentioned in the official notification",
@@ -3729,8 +3728,7 @@
     "documents_required": "Not mentioned in the official notification",
     "salary_pay_scale": "Not mentioned in the official notification",
     "important_instructions": [
-      "Online Pre-Examination Training for Candidates who Opted for PET under CRP-RRBs-XV posted on 11 Nov, 2026",
-      "Online Preliminary Exam Call Letter for CRP-RRBs-XV- Officer Scale I posted on 09 Nov, 2026"
+      "Error: Content is protected !!"
     ],
     "how_to_apply": "Not mentioned in the official notification",
     "reservation_policy": "Not mentioned in the official notification",
@@ -3740,22 +3738,21 @@
     "probation_training": "Not mentioned in the official notification",
     "career_progression": "Not mentioned in the official notification",
     "other_official_details": [
-      "Online Pre-Examination Training for Candidates who Opted for PET under CRP- RRBs-XV posted on 11 Nov, 2026",
-      "Online Preliminary Exam Call Letter for CRP-RRBs-XV- Officer Scale I posted on 09 Nov, 2026"
+      "The source page indicates that content is protected."
     ],
     "official_notification_url": "https://www.ibps.in/",
-    "apply_url": "https://www.ibps.in/",
-    "portal_category": "results-admit-cards",
-    "priority_score": 75,
-    "priority_reason": "The page provides official updates regarding admit cards and pre-examination training for ongoing banking examinations (CRP-RRBs-XV).",
+    "apply_url": "Not mentioned in the official notification",
+    "portal_category": "latest-notifications",
+    "priority_score": 10,
+    "priority_reason": "The official source page lists the category page for CRP RRBs, but the actual content is protected and contains no specific recruitment details.",
     "title": "IBPS RRB Office Assistants — Preliminary Examination",
     "type": "Exam",
     "state": "Central Goverment",
-    "status": "Upcoming",
+    "status": "Closed",
     "category": "Exam",
     "source_url": "https://www.ibps.in/",
     "_extractor_version": "2026-09-12-universal-all-data-v2",
-    "_sheet_fingerprint": "2f8c68a2900f187fbf0a9f65fdf1d723f5e4625f5ef04484db7871abdbfa4026"
+    "_sheet_fingerprint": "f02b61e83b9e9b2382ed09709f8a7ed772c3bd796ebbcf0acb4fa97633b215a5"
   },
   "ibps-rrb-officer-scale-ii-iii-single-examination": {
     "organization": "Institute of Banking Personnel Selection (IBPS)",
@@ -5810,7 +5807,7 @@
     "_sheet_fingerprint": "ae01b3ee1fd888d9d20bd7135e7f4e98db0155dad431d9412e19f2969f70405c"
   },
   "assistant-scientist-analyst-grade-ii-in-telangana-pollution-control-board": {
-    "organization": "Telangana Public Service Commission (TGPSC) / Telangana Pollution Control Board",
+    "organization": "Telangana Public Service Commission (TGPSC)",
     "advertisement_number": "01/OG/PC/2026",
     "post_names": [
       "ASSISTANT SCIENTIST (ANALYST GRADE -II) IN TELANGANA POLLUTION CONTROL BOARD"
@@ -5834,7 +5831,7 @@
     "documents_required": "Not mentioned in the official notification",
     "salary_pay_scale": "Not mentioned in the official notification",
     "important_instructions": [
-      "The candidates may note that the mode of examination for the above is Computer Based Test (CBT) Mode."
+      "The mode of examination for the above is Computer Based Test (CBT) Mode."
     ],
     "how_to_apply": "Not mentioned in the official notification",
     "reservation_policy": "Not mentioned in the official notification",
@@ -5844,25 +5841,25 @@
     "probation_training": "Not mentioned in the official notification",
     "career_progression": "Not mentioned in the official notification",
     "other_official_details": [
-      "Schedule of recruitment examinations announced by TGPSC, Hyderabad dated 28/09/2026."
+      "Schedule of recruitment examinations announced by TGPSC Hyderabad vide Web Note dated 28/09/2026."
     ],
     "official_notification_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQi1OT1RFLUVYQU1TLVNDSEVEVUxFMjAyNjA5MjgxNTE3MDgucGRmYWNjZXNzdGltZT0yMDI2LTEyLTMxr95v17a0y2d8i13v",
     "apply_url": "Not mentioned in the official notification",
     "portal_category": "upcoming-exams",
-    "priority_score": 75,
-    "priority_reason": "Official exam schedule web note issued by TGPSC for Assistant Scientist (Analyst Grade -II) in Telangana Pollution Control Board with exam date set for 24/10/2026.",
+    "priority_score": 85,
+    "priority_reason": "Official exam schedule notification issued by TGPSC for recruitment examinations with specific dates.",
     "title": "ASSISTANT SCIENTIST\r\n(ANALYST GRADE -II) IN\r\nTELANGANA POLLUTION\r\nCONTROL BOARD",
     "type": "Exam",
     "state": "Telangana",
-    "status": "Notification Published",
+    "status": "Closed",
     "category": "Exam",
     "source_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQi1OT1RFLUVYQU1TLVNDSEVEVUxFMjAyNjA5MjgxNTE3MDgucGRmYWNjZXNzdGltZT0yMDI2LTEyLTMxr95v17a0y2d8i13v",
     "_extractor_version": "2026-09-12-universal-all-data-v2",
-    "_sheet_fingerprint": "e122b23bd6d837ba863620bdff2afcf05b331490212d09a3cedf338726a241e2"
+    "_sheet_fingerprint": "f1f2afc6968c31334f644058fdfa9fa7a3fbf3412486fddfdcda537fe78a129a"
   },
   "assistant-environmental-engineer-in-telangana-pollution-control-board": {
-    "organization": "Telangana Public Service Commission (TGPSC)",
-    "advertisement_number": "02/OG/PC/2026",
+    "organization": "Telangana Public Service Commission (TGPSC), Hyderabad",
+    "advertisement_number": "02/OG/PC/2026 (Issued Date: 02/06/2026)",
     "post_names": [
       "ASSISTANT ENVIRONMENTAL ENGINEER IN TELANGANA POLLUTION CONTROL BOARD"
     ],
@@ -5895,21 +5892,21 @@
     "probation_training": "Not mentioned in the official notification",
     "career_progression": "Not mentioned in the official notification",
     "other_official_details": [
-      "Schedule of recruitment examinations announced via web note dated 28/09/2026 by Secretary, TGPSC, Hyderabad."
+      "Web note regarding the schedule of recruitment examinations issued by the Secretary, TGPSC, Hyderabad on 28/09/2026 in continuation of earlier recruitment notifications."
     ],
     "official_notification_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQi1OT1RFLUVYQU1TLVNDSEVEVUxFMjAyNjA5MjgxNTE3MDgucGRmYWNjZXNzdGltZT0yMDI2LTEyLTMxr95v17a0y2d8i13v",
     "apply_url": "Not mentioned in the official notification",
     "portal_category": "upcoming-exams",
     "priority_score": 75,
-    "priority_reason": "The official document is a direct recruitment examination schedule notice released by TGPSC for a specific post with an announced CBT exam date.",
+    "priority_reason": "The official document is a direct exam schedule web note released by TGPSC announcing the exact Computer Based Test (CBT) examination date for the Assistant Environmental Engineer post.",
     "title": "ASSISTANT ENVIRONMENTAL\r\nENGINEER IN TELANGANA\r\nPOLLUTION CONTROL\r\nBOARD",
     "type": "Exam",
     "state": "Telangana",
-    "status": "Notification Published",
+    "status": "Closed",
     "category": "Exam",
     "source_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQi1OT1RFLUVYQU1TLVNDSEVEVUxFMjAyNjA5MjgxNTE3MDgucGRmYWNjZXNzdGltZT0yMDI2LTEyLTMxr95v17a0y2d8i13v",
     "_extractor_version": "2026-09-12-universal-all-data-v2",
-    "_sheet_fingerprint": "2238b2d7b28c01f6782483a1b7a679b1902b1a082e4fa7b413a4bc15cb1b8ea0"
+    "_sheet_fingerprint": "9c7b6c30d0b7ad70242853e363515eabe8eccacfdea94bf1908e3ea92e90d326"
   },
   "assistant-executive-engineers-civil-in-roads-buildings-department": {
     "organization": "Telangana Public Service Commission (TGPSC), Hyderabad",
@@ -5947,27 +5944,29 @@
     "career_progression": "Not mentioned in the official notification",
     "other_official_details": [
       "Place: Hyderabad",
-      "Date: 28/09/2026"
+      "Date: 28/09/2026",
+      "Issued by: SECRETARY, TGPSC"
     ],
     "official_notification_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQi1OT1RFLUVYQU1TLVNDSEVEVUxFMjAyNjA5MjgxNTE3MDgucGRmYWNjZXNzdGltZT0yMDI2LTEyLTMxr95v17a0y2d8i13v",
     "apply_url": "Not mentioned in the official notification",
     "portal_category": "upcoming-exams",
-    "priority_score": 85,
-    "priority_reason": "The notification announces the official examination schedule (dates and mode) for the Assistant Executive Engineers (Civil) recruitment by TGPSC.",
+    "priority_score": 80,
+    "priority_reason": "Official exam schedule release announcement by TGPSC for Assistant Executive Engineers (Civil) specifying dates and mode of examination.",
     "title": "ASSISTANT EXECUTIVE\r\nENGINEERS (CIVIL) IN ROADS\r\n& BUILDINGS DEPARTMENT",
     "type": "Exam",
     "state": "Telangana",
-    "status": "Notification Published",
+    "status": "Closed",
     "category": "Exam",
     "source_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQi1OT1RFLUVYQU1TLVNDSEVEVUxFMjAyNjA5MjgxNTE3MDgucGRmYWNjZXNzdGltZT0yMDI2LTEyLTMxr95v17a0y2d8i13v",
     "_extractor_version": "2026-09-12-universal-all-data-v2",
-    "_sheet_fingerprint": "9f0b279a290780077be92856077a7c5090d4dfef13ba7bbcc9664281b4db2232"
+    "_sheet_fingerprint": "ffa469b9743e3721ace1e92c141251e819d9f31279f64d189aa592844e40a9ea"
   },
   "deputy-educational-officers-gazetted-head-master-grade-i-in-school-education-department": {
     "organization": "Telangana Public Service Commission (TGPSC), Hyderabad",
-    "advertisement_number": "03/G/SE/2026",
+    "advertisement_number": "03/G/SE/2026 (Issued Date: 05/06/2026)",
     "post_names": [
-      "Deputy Educational Officers / Gazetted Head Master Grade-I in School Education Department"
+      "DEPUTY EDUCATIONAL OFFICERS",
+      "GAZETTED HEAD MASTER GRADE-I IN SCHOOL EDUCATION DEPARTMENT"
     ],
     "total_vacancies": "Not mentioned in the official notification",
     "vacancy_breakdown": "Not mentioned in the official notification",
@@ -6005,16 +6004,16 @@
     "official_notification_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQi1OT1RFLUVYQU1TLVNDSEVEVUxFMjAyNjA5MjgxNTE3MDgucGRmYWNjZXNzdGltZT0yMDI2LTEyLTMxr95v17a0y2d8i13v",
     "apply_url": "Not mentioned in the official notification",
     "portal_category": "upcoming-exams",
-    "priority_score": 85,
-    "priority_reason": "Official exam schedule web note published by TGPSC for Deputy Educational Officers / Gazetted Head Master Grade-I, detailing the exact examination dates and mode for candidates.",
+    "priority_score": 75,
+    "priority_reason": "Official schedule announcement for recruitment examinations by TGPSC, indicating specific upcoming examination dates for candidates to note.",
     "title": "DEPUTY EDUCATIONAL\r\nOFFICERS / GAZETTED HEAD\r\nMASTER GRADE-I IN SCHOOL\r\nEDUCATION DEPARTMENT",
     "type": "Exam",
     "state": "Telangana",
-    "status": "Notification Published",
+    "status": "Closed",
     "category": "Exam",
     "source_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQi1OT1RFLUVYQU1TLVNDSEVEVUxFMjAyNjA5MjgxNTE3MDgucGRmYWNjZXNzdGltZT0yMDI2LTEyLTMxr95v17a0y2d8i13v",
     "_extractor_version": "2026-09-12-universal-all-data-v2",
-    "_sheet_fingerprint": "0ca113aa302fc915a63fb4d6b04c2d5a1493513b2c2ae372cb5cb7b0e687ed6b"
+    "_sheet_fingerprint": "089a8b6b88800120a9195c92be4b4ea7e8e84cd129440814254e6c0751bc0bfd"
   },
   "assistant-scientist-analyst-grade-ll-master-question-paper-with-key-27-10-2026-to-30-10-2026-up-to-5-00-pm": {
     "organization": "Telangana Public Service Commission (TGPSC) / Telangana Pollution Control Board",
@@ -6076,595 +6075,805 @@
     "_sheet_fingerprint": "0314d9f1fa41e75544835200184b7d919e3367d2614a7bf60eb07a8276d4f682"
   },
   "mandal-planning-and-statistical-officers-assistant-statistical-officers-in-directorate-of-economics-and-statistics": {
-    "organization": "Telangana Public Service Commission: Hyderabad (TGPSC)",
-    "advertisement_number": "07/G/ES/2026",
+    "organization": "TELANGANA PUBLIC SERVICE COMMISSION: HYDERABAD",
+    "advertisement_number": "NOTIFICATION NO. 07/G/ES/2026, DATED: 28/10/2026",
     "post_names": [
-      "Mandal Planning and Statistical Officers",
-      "Assistant Statistical Officers"
+      "Mandal Planning and Statistical Officers / Assistant Statistical Officers in Directorate of Economics & Statistics"
     ],
-    "total_vacancies": 102,
+    "total_vacancies": "102",
     "vacancy_breakdown": [
       {
         "zone": "ZONE-I",
-        "breakdown": {
-          "OC": {
-            "UR": 1,
-            "L": 4
-          },
-          "EWS": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-A": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-B": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-C": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-D": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-E": {
-            "UR": 0,
-            "L": 0
-          },
-          "SC-GR-I": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-II": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-III": {
-            "UR": 0,
-            "L": 0
-          },
-          "ST": {
-            "UR": 0,
-            "L": 1
-          },
-          "VH": {
-            "UR": 0,
-            "L": 1
-          },
-          "HH": {
-            "UR": 0,
-            "L": 0
-          },
-          "OH": {
-            "UR": 0,
-            "L": 0
-          },
-          "MH": {
-            "UR": 0,
-            "L": 0
-          },
-          "EX-SER": {
-            "UR": 0,
-            "L": 0
-          },
-          "SPORTS": {
-            "UR": 0,
-            "L": 0
-          },
-          "TOTAL": {
-            "UR": 1,
-            "L": 11
-          }
-        }
+        "category": "OC",
+        "ur": "1",
+        "l": "4"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "EWS",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "BC-A",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "BC-B",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "BC-C",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "BC-D",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "BC-E",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "SC-GR-I",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "SC-GR-II",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "SC-GR-III",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "ST",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "VH",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "HH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "OH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "MH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "EX-SER",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "SPORTS",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-I",
+        "category": "TOTAL",
+        "ur": "1",
+        "l": "11"
       },
       {
         "zone": "ZONE-II",
-        "breakdown": {
-          "OC": {
-            "UR": 1,
-            "L": 5
-          },
-          "EWS": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-A": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-B": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-C": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-D": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-E": {
-            "UR": 0,
-            "L": 0
-          },
-          "SC-GR-I": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-II": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-III": {
-            "UR": 0,
-            "L": 0
-          },
-          "ST": {
-            "UR": 0,
-            "L": 1
-          },
-          "VH": {
-            "UR": 0,
-            "L": 1
-          },
-          "HH": {
-            "UR": 0,
-            "L": 0
-          },
-          "OH": {
-            "UR": 0,
-            "L": 0
-          },
-          "MH": {
-            "UR": 0,
-            "L": 0
-          },
-          "EX-SER": {
-            "UR": 0,
-            "L": 0
-          },
-          "SPORTS": {
-            "UR": 0,
-            "L": 0
-          },
-          "TOTAL": {
-            "UR": 1,
-            "L": 13
-          }
-        }
+        "category": "OC",
+        "ur": "1",
+        "l": "5"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "EWS",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "BC-A",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "BC-B",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "BC-C",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "BC-D",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "BC-E",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "SC-GR-I",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "SC-GR-II",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "SC-GR-III",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "ST",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "VH",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "HH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "OH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "MH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "EX-SER",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "SPORTS",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-II",
+        "category": "TOTAL",
+        "ur": "1",
+        "l": "13"
       },
       {
         "zone": "ZONE-III",
-        "breakdown": {
-          "OC": {
-            "UR": 1,
-            "L": 5
-          },
-          "EWS": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-A": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-B": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-C": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-D": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-E": {
-            "UR": 0,
-            "L": 0
-          },
-          "SC-GR-I": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-II": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-III": {
-            "UR": 0,
-            "L": 0
-          },
-          "ST": {
-            "UR": 0,
-            "L": 2
-          },
-          "VH": {
-            "UR": 0,
-            "L": 1
-          },
-          "HH": {
-            "UR": 0,
-            "L": 0
-          },
-          "OH": {
-            "UR": 0,
-            "L": 0
-          },
-          "MH": {
-            "UR": 0,
-            "L": 0
-          },
-          "EX-SER": {
-            "UR": 0,
-            "L": 0
-          },
-          "SPORTS": {
-            "UR": 0,
-            "L": 0
-          },
-          "TOTAL": {
-            "UR": 1,
-            "L": 14
-          }
-        }
+        "category": "OC",
+        "ur": "1",
+        "l": "5"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "EWS",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "BC-A",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "BC-B",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "BC-C",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "BC-D",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "BC-E",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "SC-GR-I",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "SC-GR-II",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "SC-GR-III",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "ST",
+        "ur": "--",
+        "l": "2"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "VH",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "HH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "OH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "MH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "EX-SER",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "SPORTS",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-III",
+        "category": "TOTAL",
+        "ur": "1",
+        "l": "14"
       },
       {
         "zone": "ZONE-IV",
-        "breakdown": {
-          "OC": {
-            "UR": 1,
-            "L": 5
-          },
-          "EWS": {
-            "UR": 0,
-            "L": 2
-          },
-          "BC-A": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-B": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-C": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-D": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-E": {
-            "UR": 0,
-            "L": 0
-          },
-          "SC-GR-I": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-II": {
-            "UR": 0,
-            "L": 2
-          },
-          "SC-GR-III": {
-            "UR": 0,
-            "L": 0
-          },
-          "ST": {
-            "UR": 0,
-            "L": 2
-          },
-          "VH": {
-            "UR": 0,
-            "L": 1
-          },
-          "HH": {
-            "UR": 0,
-            "L": 0
-          },
-          "OH": {
-            "UR": 0,
-            "L": 0
-          },
-          "MH": {
-            "UR": 0,
-            "L": 0
-          },
-          "EX-SER": {
-            "UR": 0,
-            "L": 0
-          },
-          "SPORTS": {
-            "UR": 0,
-            "L": 0
-          },
-          "TOTAL": {
-            "UR": 1,
-            "L": 16
-          }
-        }
+        "category": "OC",
+        "ur": "1",
+        "l": "5"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "EWS",
+        "ur": "--",
+        "l": "2"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "BC-A",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "BC-B",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "BC-C",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "BC-D",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "BC-E",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "SC-GR-I",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "SC-GR-II",
+        "ur": "--",
+        "l": "2"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "SC-GR-III",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "ST",
+        "ur": "--",
+        "l": "2"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "VH",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "HH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "OH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "MH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "EX-SER",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "SPORTS",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-IV",
+        "category": "TOTAL",
+        "ur": "1",
+        "l": "16"
       },
       {
         "zone": "ZONE-V",
-        "breakdown": {
-          "OC": {
-            "UR": 1,
-            "L": 2
-          },
-          "EWS": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-A": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-B": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-C": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-D": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-E": {
-            "UR": 0,
-            "L": 0
-          },
-          "SC-GR-I": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-II": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-III": {
-            "UR": 0,
-            "L": 0
-          },
-          "ST": {
-            "UR": 0,
-            "L": 0
-          },
-          "VH": {
-            "UR": 0,
-            "L": 1
-          },
-          "HH": {
-            "UR": 0,
-            "L": 0
-          },
-          "OH": {
-            "UR": 0,
-            "L": 0
-          },
-          "MH": {
-            "UR": 0,
-            "L": 0
-          },
-          "EX-SER": {
-            "UR": 0,
-            "L": 0
-          },
-          "SPORTS": {
-            "UR": 0,
-            "L": 0
-          },
-          "TOTAL": {
-            "UR": 1,
-            "L": 6
-          }
-        }
+        "category": "OC",
+        "ur": "1",
+        "l": "2"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "EWS",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "BC-A",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "BC-B",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "BC-C",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "BC-D",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "BC-E",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "SC-GR-I",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "SC-GR-II",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "SC-GR-III",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "ST",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "VH",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "HH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "OH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "MH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "EX-SER",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "SPORTS",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-V",
+        "category": "TOTAL",
+        "ur": "1",
+        "l": "6"
       },
       {
         "zone": "ZONE-VI",
-        "breakdown": {
-          "OC": {
-            "UR": 1,
-            "L": 7
-          },
-          "EWS": {
-            "UR": 0,
-            "L": 2
-          },
-          "BC-A": {
-            "UR": 0,
-            "L": 2
-          },
-          "BC-B": {
-            "UR": 0,
-            "L": 2
-          },
-          "BC-C": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-D": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-E": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-I": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-II": {
-            "UR": 0,
-            "L": 2
-          },
-          "SC-GR-III": {
-            "UR": 0,
-            "L": 1
-          },
-          "ST": {
-            "UR": 0,
-            "L": 2
-          },
-          "VH": {
-            "UR": 0,
-            "L": 1
-          },
-          "HH": {
-            "UR": 0,
-            "L": "1CF"
-          },
-          "OH": {
-            "UR": 0,
-            "L": 0
-          },
-          "MH": {
-            "UR": 0,
-            "L": 0
-          },
-          "EX-SER": {
-            "UR": 0,
-            "L": 0
-          },
-          "SPORTS": {
-            "UR": 0,
-            "L": 0
-          },
-          "TOTAL": {
-            "UR": 1,
-            "L": 24
-          }
-        }
+        "category": "OC",
+        "ur": "1",
+        "l": "7"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "EWS",
+        "ur": "--",
+        "l": "2"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "BC-A",
+        "ur": "--",
+        "l": "2"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "BC-B",
+        "ur": "--",
+        "l": "2"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "BC-C",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "BC-D",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "BC-E",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "SC-GR-I",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "SC-GR-II",
+        "ur": "--",
+        "l": "2"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "SC-GR-III",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "ST",
+        "ur": "--",
+        "l": "2"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "VH",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "HH",
+        "ur": "--",
+        "l": "1CF"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "OH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "MH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "EX-SER",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "SPORTS",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VI",
+        "category": "TOTAL",
+        "ur": "1",
+        "l": "24"
       },
       {
         "zone": "ZONE-VII",
-        "breakdown": {
-          "OC": {
-            "UR": 1,
-            "L": 4
-          },
-          "EWS": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-A": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-B": {
-            "UR": 0,
-            "L": 1
-          },
-          "BC-C": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-D": {
-            "UR": 0,
-            "L": 0
-          },
-          "BC-E": {
-            "UR": 0,
-            "L": 0
-          },
-          "SC-GR-I": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-II": {
-            "UR": 0,
-            "L": 1
-          },
-          "SC-GR-III": {
-            "UR": 0,
-            "L": 0
-          },
-          "ST": {
-            "UR": 0,
-            "L": 1
-          },
-          "VH": {
-            "UR": 0,
-            "L": 1
-          },
-          "HH": {
-            "UR": 0,
-            "L": 0
-          },
-          "OH": {
-            "UR": 0,
-            "L": 0
-          },
-          "MH": {
-            "UR": 0,
-            "L": 0
-          },
-          "EX-SER": {
-            "UR": 0,
-            "L": 0
-          },
-          "SPORTS": {
-            "UR": 0,
-            "L": 0
-          },
-          "TOTAL": {
-            "UR": 1,
-            "L": 11
-          }
-        }
+        "category": "OC",
+        "ur": "1",
+        "l": "4"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "EWS",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "BC-A",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "BC-B",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "BC-C",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "BC-D",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "BC-E",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "SC-GR-I",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "SC-GR-II",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "SC-GR-III",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "ST",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "VH",
+        "ur": "--",
+        "l": "1"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "HH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "OH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "MH",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "EX-SER",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "SPORTS",
+        "ur": "--",
+        "l": "--"
+      },
+      {
+        "zone": "ZONE-VII",
+        "category": "TOTAL",
+        "ur": "1",
+        "l": "11"
       }
     ],
-    "job_location": "Telangana State (Zonal Cadre)",
-    "educational_qualification": [
-      "Must possess a Bachelor’s Degree with Statistics as one of the main subjects (OR)",
-      "Bachelor’s Degree with Mathematics (with Statistics as a paper in one year or two years or all the three years as the case may be) as one of the main subjects (OR)",
-      "Bachelor’s Degree with Economics (with Statistics as a paper in one year or two years or all the three years as the case may be) as one of the main subjects (OR)",
-      "Bachelor’s Degree with Commerce (with Statistics as a paper in one year or two years or all the three years as the case may be) as one of the main subjects (OR)",
-      "Bachelor’s Degree with Computer Science (with Statistics as a paper in one year or two years or all the three years as the case may be) as one of the main subjects from a University established or incorporated by or under a Central Act or State Act, or such Institutions declared as deemed to be Universities under Section 3 of the University Grants Commission Act, 1956 or a foreign University approved by the Central Government from time to time."
-    ],
+    "job_location": "Telangana State",
+    "educational_qualification": "Must possess (i) Bachelor’s Degree with Statistics as one of the main subjects, (OR) (ii) Bachelor’s Degree with Mathematics (with Statistics as a paper in one year or two years or all the three years as the case may be) as one of the main subjects, (OR) (iii) Bachelor’s Degree with Economics (with Statistics as a paper in one year or two years or all the three years as the case may be) as one of the main subjects, (OR) (iv) Bachelor’s Degree with Commerce (with Statistics as a paper in one year or two years or all the three years as the case may be) as one of the main subjects, (OR) (v) Bachelor’s Degree with Computer Science (with Statistics as a paper in one year or two years or all the three years as the case may be) as one of the main subjects from a University established or incorporated by or under a Central Act or State Act, or such Institutions declared as deemed to be Universities under Section 3 of the University Grants Commission Act, 1956 or a foreign University approved by the Central Government from time to time.",
     "other_eligibility": [
       "He/She is a citizen of India.",
       "He/She possesses the academic and other qualifications prescribed for the post.",
       "His/Her character and antecedents are such as to qualify him / her for such service."
     ],
-    "age_limit": "18 to 44 years as on 01/07/2026. An applicant should not be born after 01/07/2008 and should not be born before 02/07/1982. No person shall be eligible if he/she is less than 18 years of age or crossed 61 years of age (superannuation age).",
+    "age_limit": "18 to 44 years as on 01/07/2026 (applicant should not be born after 01/07/2008 and not before 02/07/1982).",
     "age_relaxation": [
-      "SC / ST / BCs & EWS: 5 Years",
+      "SC/ST/BCs & EWS: 5 Years",
       "Physically Handicapped persons: 10 Years",
       "Telangana State Government Employees (Employees of Corporations, Municipalities etc., are not eligible): Up to 5 Years based on the length of regular service.",
-      "Ex-Servicemen: 3 years & length of service rendered in the armed forces (applicable for those released other than by way of dismissal or discharge on account of misconduct or inefficiency).",
-      "N.C.C. (who have worked as Instructor in N.C.C.): 3 Years & length of service rendered in the N.C.C. (applicable for persons recruited as whole-time Cadet Corps Instructor on or after 1st January, 1963 on discharge after serving for not less than six months)."
+      "Ex-Servicemen: 3 years & length of service rendered in the armed forces.",
+      "N.C.C. (who have worked as Instructor in N.C.C.): 3 Years & length of service rendered in the N.C.C."
     ],
     "application_fee": [
-      "Online Application Processing Fee: Rs. 1000/- (Rupees One Thousand Only) for OC & BC applicants and Rs. 500/- (Rupees Five Hundred only) for SC, ST and PwD candidates.",
-      "Examination Fee: Rs. 80/- (Rupees Eighty Only) for applicable candidates. All unemployed applicants are exempted from payment of examination fee. All Employees of any Government (Central / State / PSUs / Corporations / Other Government Sector) shall pay the prescribed examination fee."
+      "Application processing fee: Rs. 1000/- for OC & BC applicants and Rs. 500/- for SC, ST and PwD candidates.",
+      "Examination fee: Rs. 80/- for applicable candidates (All unemployed applicants are exempted from payment of examination fee, while all Employees of any Government shall pay the prescribed examination fee)."
     ],
     "application_start": "30/10/2026",
     "application_end": "27/11/2026",
-    "exam_date": "January – 2027 (Tentative Schedule)",
+    "exam_date": "January – 2027 (Tentative)",
     "selection_process": [
-      "Selection of candidates will be made by examination (Objective Type) by CBRT / OMR based mode and the selection will be based on marks secured in the examination.",
-      "Qualifying marks for selection: OC, Sportspersons & EWS – not less than 40%, BCs – not less than 35%, SCs, STs & PHs – not less than 30%.",
-      "Candidates will be selected and allotted to the post as per their merit and order of preference (web-option exercised by the candidate) against the vacancies available."
+      "Examination (Objective Type) by CBRT / OMR based and selection will be based on marks secured in the examination.",
+      "Qualifying marks: OC, Sportspersons & EWS – not less than 40%, BCs - not less than 35% and SCs, STs & PHs – not less than 30%.",
+      "Medical Examination for physical fitness."
     ],
     "exam_pattern": [
-      "Paper-I: General Studies and General Abilities - 150 Questions, 150 Marks, Duration: 150 Minutes (Bilingual: English and Telugu)",
-      "Paper-II: Statistics (Common for all) (Degree Level) - 150 Questions, 150 Marks, Duration: 150 Minutes (Bilingual: English and Telugu)",
-      "Total: 300 Marks"
+      "Paper-I: General Studies and General Abilities: 150 Questions, 150 Minutes, 150 Marks (Bilingual i.e., English and Telugu).",
+      "Paper-II: Statistics (Common for all) (Degree Level): 150 Questions, 150 Minutes, 150 Marks.",
+      "Total: 300 Questions, 300 Marks."
     ],
     "syllabus": [
-      "Paper-I: General Studies and General Abilities: 1. Current Affairs – Regional, National and International; 2. International Relations and Events; 3. General Science; India’s achievements in Science and Technology; 4. Environmental issues and Disaster Management; 5. Economy of India and Telangana; 6. Geography of India with a focus on Telangana; 7. Indian Constitution and Polity with a focus on local self-Government; 8. Society, Culture, Heritage, Arts and Literature of Telangana; 9. Policies of Telangana State; 10. History of Modern India with a focus on Indian National Movement; 11. History of Telangana with special emphasis on Movement for Telangana Statehood; 12. Logical Reasoning, Analytical Ability and Data Interpretation; 13. Basic English.",
-      "Paper-II: Statistics (Common for all) (Degree Level): I. Introduction to Statistics: Meaning, importance and limitations of statistics - Collection of data - Primary and Secondary data. Sampling (Random, Non-Random) - Census - Schedule and questionnaire – Frequency distribution - Tabulation - Diagrammatic and graphic presentation of data; II. Measures of Central Tendency, Dispersion, Skewness and Kurtosis: Meaning, objectives and characteristics of measures of central tendency - Types of Averages: Arithmetic Mean, Geometric Mean, Harmonic Mean, Median, Mode, Deciles, Percentiles - Properties of averages and their applications. Dispersion: Meaning and properties - Types: Range, Quartile Deviation, Mean Deviation, Standard Deviation, Coefficient of Variation. Skewness: Meaning - Karl Pearson’s and Bowley’s Measures of Skewness and Kurtosis; III. Probability: Random experiment, sample space, event, algebra of events, probability on a discrete sample space, basic theorems of probability and simple examples based on theorems, conditional, probability of an event, independent events, Baye’s theorem and its applications; IV. Concept of Random variable: Discrete and Continuous, Bernouli, Binominal and Poisson distributions, Normal distribution and its applications and uses. Concept of Un biased estimator, consistency, efficiency and sufficiency, large and small sample tests. Concept of null and alternative hypothesis; V. Correlation and Regression: Correlation: Meaning and uses - Types of correlation - Karlpearson’s correlation coefficient - Spearman’s Rank correlation - Probable error. Regression analysis: Meaning and utility - Comparison between Correlation and Regression - Regression Equations - Interpretation of Regression Coefficient; VI. Analysis of Time Series and Index Numbers: Time Series Analysis: Meaning and utility - Components of time series - Measurement of trend and seasonal variations - Utility of decomposition of time series - Decentralization of data. Index Numbers: Meaning and importance - Methods of construction of index numbers: Price Index Numbers, Quantity Index Numbers - Tests of Adequacy of Index Numbers - Deflating Index Numbers - Cost of living Index Numbers - Limitation of Index Numbers; VII. SAMPLING TECHNIQUES: Complete enumeration vs. Sampling, estimation of Sample size and Simple, Stratified and Systematic Random Sampling; VIII. Basics of Computers: Binary system, Octal and Hexadecimal systems. Conversion to and from Decimal systems. Codes, Bits, Bytes and Words. Memory of a computer, Arithmetic and Logical operations on numbers. Precision. AND, OR, XOR, NOT and Shit/Rotate operators, Algorithms and Flow charts, MS-Office."
+      "PAPER-I: GENERAL STUDIES AND GENERAL ABILITIES: 1. Current Affairs – Regional, National and International, 2. International Relations and Events, 3. General Science; India’s achievements in Science and Technology, 4. Environmental issues and Disaster Management, 5. Economy of India and Telangana, 6. Geography of India with a focus on Telangana, 7. Indian Constitution and Polity with a focus on local self-Government, 8. Society, Culture, Heritage, Arts and Literature of Telangana, 9. Policies of Telangana State, 10. History of Modern India with a focus on Indian National Movement, 11. History of Telangana with special emphasis on Movement for Telangana Statehood, 12. Logical Reasoning, Analytical Ability and Data Interpretation, 13. Basic English.",
+      "PAPER-II: STATISTICS (COMMON FOR ALL) (DEGREE LEVEL): I. Introduction to Statistics: Meaning, importance and limitations of statistics - Collection of data - Primary and Secondary data. Sampling (Random, Non-Random) - Census - Schedule and questionnaire – Frequency distribution - Tabulation - Diagrammatic and graphic presentation of data., II. Measures of Central Tendency, Dispersion, Skewness and Kurtosis: Meaning, objectives and characteristics of measures of central tendency - Types of Averages: Arithmetic Mean, Geometric Mean, Harmonic Mean, Median, Mode, Deciles, Percentiles - Properties of averages and their applications. Dispersion: Meaning and properties - Types: Range, Quartile Deviation, Mean Deviation, Standard Deviation, Coefficient of Variation. Skewness: Meaning - Karl Pearson’s and Bowley’s Measures of Skewness and Kurtosis., III. Probability: Random experiment, sample space, event, algebra of events, probability on a discrete sample space, basic theorems of probability and simple examples based on theorems, conditional, probability of an event, independent events, Baye’s theorem and its applications., IV. Concept of Random variable: Discrete and Continuous, Bernouli, Binominal and Poisson distributions, Normal distribution and its applications and uses. Concept of Un biased estimator, consistency, efficiency and sufficiency, large and small sample tests. Concept of null and alternative hypothesis., V. Correlation and Regression: Correlation: Meaning and uses - Types of correlation - Karlpearson’s correlation coefficient - Spearman’s Rank correlation - Probable error. Regression analysis: Meaning and utility - Comparison between Correlation and Regression - Regression Equations - Interpretation of Regression Coefficient., VI. Analysis of Time Series and Index Numbers: Time Series Analysis: Meaning and utility - Components of time series - Measurement of trend and seasonal variations - Utility of decomposition of time series - Decentralization of data. Index Numbers: Meaning and importance - Methods of construction of index numbers: Price Index Numbers, Quantity Index Numbers - Tests of Adequacy of Index Numbers - Deflating Index Numbers - Cost of living Index Numbers - Limitation of Index Numbers., VII. SAMPLING TECHNIQUES: Complete enumeration vs. Sampling, estimation of Sample size and Simple, Stratified and Systematic Random Sampling., VIII. Basics of Computers: Binary system, Octal and Hexadecimal systems. Conversion to and from Decimal systems. Codes, Bits, Bytes and Words. Memory of a computer, Arithmetic and Logical operations on numbers. Precision. AND, OR, XOR, NOT and Shit/Rotate operators, Algorithms and Flow charts, MS-Office."
     ],
     "documents_required": [
       "PDF Application form",
@@ -6673,45 +6882,38 @@
       "Proof of Educational Qualifications",
       "S.S.C / CBSE / ICSE (For Date of Birth)",
       "School Study Certificate (1st to 7th Class)",
-      "Certificate of Residence (where the applicant has not studied in Educational Institution) (1st to 7th Class period) obtained from competent authority of Telangana Government",
+      "Certificate of Residence (where applicable)",
       "Declaration by the Unemployed (For claiming exemption from payment of exam fee)",
-      "No Objection Certificate from Employer (even if employed at any later stage of recruitment)",
+      "No Objection Certificate from Employer",
       "Service Certificate (If any employee claimed Age relaxation)",
       "Certificate claiming sports reservation",
       "Certificate claiming Ex-servicemen for age relaxation",
-      "Community Certificate for BCs, SCs & STs obtained from Revenue Authority not below the rank of Tahasildar/RDO working under Telangana Government",
+      "Community Certificate for BCs, SCs & STs",
       "Community, Nativity and Date of Birth Certificate",
-      "Non-Creamy Layer Certificate for BCs obtained from Revenue Authority not below the rank of Tahasildar/RDO working under Telangana Government",
-      "Latest Income Certificate in prescribed format for EWS reservation obtained from Revenue Authority not below the rank of Tahasildar working under Telangana Government",
-      "Disability certificate obtained from competent medical authority in SADAREM format (for differently abled applicants)",
-      "Any other certificates required"
+      "Non-Creamy Layer Certificate for BCs (Form-VIIB)",
+      "Latest Income Certificate for EWS reservation",
+      "Disability certificate in SADAREM format (for differently abled applicants)"
     ],
-    "salary_pay_scale": "Rs. 36,750 - 1,06,990/-",
+    "salary_pay_scale": "Rs. 36,750 - 1,06,990",
     "important_instructions": [
       "One Time Registration (OTR) is not considered as an application for any post under any circumstances.",
-      "Applicants must submit ONLINE applications for this notification specifically and mandatorily.",
-      "Applicants must retain the mobile number and email-ID registered in OTR for receiving OTP/SMS/MAILS.",
-      "Any application sent through any mode other than the prescribed online mode shall not be entertained.",
-      "Appearance in all the paper/papers at the Examination is compulsory. Absence in any paper will automatically render candidature for disqualification.",
-      "Any electronic gadgets/devices such as Mobile Phones, Calculators, Smart Watches, etc., are strictly banned in the examination centre.",
-      "Writing of symbols or any type of identification marks including hall ticket number anywhere on or inside OMR/barcode sheet/answer script is strictly prohibited."
+      "The applicants need to submit ONLINE applications for this notification specifically and mandatorily.",
+      "Appearance in all the paper/papers at the Examination is compulsory. Absence in any paper will render candidature for disqualification.",
+      "Any electronic devices/gadgets, mobile phones, calculators, smart watches, etc., are strictly banned in the examination center.",
+      "Writing symbols or any type of identification marks including hall ticket number anywhere on or inside the OMR/barcode sheet/answer script, and using unauthorized pens/whitener is strictly prohibited."
     ],
     "how_to_apply": [
-      "Step-I: Visit website https://www.tgpsc.gov.in. If not registered previously, fill the OTR Form to obtain TGPSC ID. If already registered, directly access the application form using TGPSC ID.",
-      "Step-II: Click on the Online Application Link, enter TGPSC ID and Date of Birth, login with OTP, verify fetched OTR details, select examination centre, preview application, and click SAVE & PAYMENT.",
-      "Step-III: Pay the prescribed fee through online payment modes (Net Banking, Debit Card, Credit Card, UPI).",
-      "Step-IV: After payment, download and print a copy of the generated PDF application form containing the Reference ID Number for future reference."
+      "Step-I: Visit website https://www.tgpsc.gov.in and fill OTR Form to obtain TGPSC ID (or login using existing OTR).",
+      "Step-II: Click on Online Application Link, enter TGPSC ID and Date of Birth, login with OTP, verify details, select examination centre, preview application and click SAVE & PAYMENT.",
+      "Step-III: Pay the prescribed fee online through Net Banking, Debit Card, Credit Card, or UPI.",
+      "Step-IV: Download a copy of the generated PDF application form and quote the Reference ID Number for future correspondence."
     ],
     "reservation_policy": [
-      "Reservations in direct recruitment are provided for Scheduled Tribes, Scheduled Castes, Backward Classes, Economically Weaker Sections, Persons with Disabilities, and Horizontal Reservation for Women and meritorious sportsperson as per Rule 22 & 22(A) of Telangana State and Subordinate Service Rules 1996 and relevant Government Orders.",
-      "Local Reservation (95%) is applicable as per Para-8 of G.O.Ms.No.124 General Administration (SPF-MC) Department, dated 30.08.2018.",
-      "Applicants belonging to SC, ST, BC, EWS & Differently abled who avail upper age relaxation will also be considered for Open Category (OC) vacancies.",
-      "Applicants belonging to other States are not entitled for any kind of reservation."
+      "Reservations are applicable for Scheduled Tribes, Scheduled Castes, Backward Classes, Economically Weaker Sections, Persons with Disabilities, and Horizontal Reservation for Women and meritorious sportsperson as per Rule 22 & 22(A) of Telangana State and Subordinate Service Rules 1996 and relevant G.O.s.",
+      "Local Reservation (95%) is applicable as per Para-8 of G.O.Ms.No.124 General Administration (SPF-MC) Department, dated: 30.08.2018."
     ],
     "physical_standards": "Not mentioned in the official notification",
-    "medical_standards": [
-      "The appointment of selected candidates will be subject to their being found medically fit in the appropriate Medical Examination, provided he/she is of sound health, active habits free from any bodily defect or infirmity, satisfactory character and conduct."
-    ],
+    "medical_standards": "Subject to being found medically fit in the appropriate Medical Examination, being of sound health, active habits free from any bodily defect or infirmity, and satisfactory character and conduct.",
     "exam_centers": [
       "HYDERABAD (including HMDA Jurisdiction)",
       "KARIMNAGAR",
@@ -6722,23 +6924,22 @@
     "probation_training": "Not mentioned in the official notification",
     "career_progression": "Not mentioned in the official notification",
     "other_official_details": [
-      "The recruitment will be made to the vacancies notified before the examination only. There shall be no waiting list.",
-      "Unfilled and non-joining vacancies will be carried forward to next recruitment.",
-      "Scores of candidates for Computer Based Tests conducted in Multi-sessions will be normalized and results announced on a percentile basis."
+      "No waiting list shall be maintained as per G.O. Ms. No. 81 and G.O. Ms. No. 544.",
+      "Normalization formula is applied for Computer Based Recruitment Tests conducted in multi-sessions."
     ],
     "official_notification_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MTkwNzMwLnBkZmFjY2Vzc3RpbWU9MjAyNy0wMS0yOA==r95v17a0y2d8i13v",
     "apply_url": "https://www.tgpsc.gov.in",
     "portal_category": "latest-notifications",
     "priority_score": 95,
-    "priority_reason": "The notification is a live state public service commission recruitment for gazetted/officer level posts with an active application window, specific educational requirements, and scheduled exam timeframe.",
+    "priority_reason": "The notification is a live state public service commission recruitment for direct recruitment with an active application window and substantial vacancies, making it highly important for government-job seekers.",
     "title": "MANDAL PLANNING AND\r\nSTATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN\r\nDIRECTORATE OF ECONOMICS AND STATISTICS",
     "type": "Job",
     "state": "Telangana",
-    "status": "Open",
+    "status": "Closed",
     "category": "Job",
     "source_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MTkwNzMwLnBkZmFjY2Vzc3RpbWU9MjAyNy0wMS0yOA==r95v17a0y2d8i13v",
     "_extractor_version": "2026-09-12-universal-all-data-v2",
-    "_sheet_fingerprint": "0dfd731ec0c2fdd720140c83c941ae6daeb619480eb4d35ce44ca2881c11f814"
+    "_sheet_fingerprint": "e674f5cc42604c964415955271771db016beb82ea49d9eb9f0d71b8968d6d43a"
   },
   "assistant-environmental-engineer-in-telangana-pollution-control-board-preamble-for-certificate-verification-18-11-2026-from-10-30-am-to-5-00-pm-and-reserve-day-would-be-on-19-11-20": {
     "organization": "Telangana Public Service Commission (TGPSC)",
@@ -6806,7 +7007,7 @@
   },
   "assistant-executive-engineers-electrical-in-transport-roads-buildings-department-computer-based-test-cbt-announced": {
     "organization": "Telangana Public Service Commission, Hyderabad",
-    "advertisement_number": "Notification No.02/G/RB/2026, Dated:02/06/2026",
+    "advertisement_number": "Notification No.02/G/RB/2026",
     "post_names": [
       "Assistant Executive Engineers (Electrical) in Transport, Roads & Buildings Department"
     ],
@@ -6837,24 +7038,23 @@
     "probation_training": "Not mentioned in the official notification",
     "career_progression": "Not mentioned in the official notification",
     "other_official_details": [
-      "Web Note regarding the recruitment examination schedule",
       "Place: Hyderabad",
       "Date: 17/11/2026",
-      "Issued by: SECRETARY I/C, TGPSC"
+      "Issued by Secretary I/C, TGPSC"
     ],
     "official_notification_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQk5PVEUtQUVFRS1FWEFNUy1TQ0hFRFVMRTIwMjYxMTE3MTY0OTIxLnBkZmFjY2Vzc3RpbWU9MjAyNi0xMi0zMQ==r95v17a0y2d8i13v",
     "apply_url": "Not mentioned in the official notification",
     "portal_category": "upcoming-exams",
-    "priority_score": 75,
-    "priority_reason": "The official notification announces the examination schedule (Computer Based Test) for Assistant Executive Engineers (Electrical) in TGPSC, which is important for candidates tracking exam dates.",
+    "priority_score": 85,
+    "priority_reason": "Official exam schedule web note released by TGPSC for Assistant Executive Engineers (Electrical) announcing the CBT date.",
     "title": "ASSISTANT EXECUTIVE ENGINEERS (ELECTRICAL) IN\nTRANSPORT, ROADS & BUILDINGS DEPARTMENT. Computer Based Test (CBT) announced.",
     "type": "Exam",
     "state": "Telangana",
-    "status": "Notification Published",
+    "status": "Closed",
     "category": "Exam",
     "source_url": "https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL1dFQk5PVEUtQUVFRS1FWEFNUy1TQ0hFRFVMRTIwMjYxMTE3MTY0OTIxLnBkZmFjY2Vzc3RpbWU9MjAyNi0xMi0zMQ==r95v17a0y2d8i13v",
     "_extractor_version": "2026-09-12-universal-all-data-v2",
-    "_sheet_fingerprint": "018a55cce0620716ce44efcf365c1ef4feedf40786b81a0dbcb309a90bc94a00"
+    "_sheet_fingerprint": "db6f5b997aa43747294ae2117b4fd6b963c2b38765823ea9a8e11eb8e27b41d7"
   },
   "s-i-pwt-2026-dated-29th-nov-2026-preliminary-key": {
     "organization": "Telangana State Level Police Recruitment Board (TGPRB)",
